@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web Technologies</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(lightblue, white);
+    text-align: center;
+    margin: 0;
+  }
+
+  a.open-link {
+    color: darkblue;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, text-decoration 0.3s;
+  }
+
+  a.open-link:hover {
+    color: dodgerblue;
+    text-decoration: underline;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+
+  th, td {
+    padding: 12px;
+  }
+
+  tr:nth-child(even) {
+    background-color: whitesmoke;
+  }
+
+  tr:first-child {
+    background-color: navy;
+    color: white;
+  }
+
+  .container {
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px gray;
+  }
+
+  .header, .footer {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+  }
+
+  .footer p {
+    margin: 5px 0;
+  }
+
+  h2 {
+    color: navy;
+    margin-top: 25px;
+  }
+</style>
+</head>
+
+<body>
+<div class="header">
+  <h1>Web Technologies Course Website</h1>
+  <p>Lecture Summaries Portal</p>
+</div>
+
+<div class="container">
+
+  <h2>Student Information</h2>
+  <p><b>Name:</b> Esha Minahil</p>
+  <p><b>Registration No:</b> SP24-BSE-010</p>
+  <p><b>Course:</b> Web Technologies</p>
+
+  <h2>Lecture List</h2>
+
+  <table>
+    <tr>
+      <th>Lecture No</th>
+      <th>Lecture Title</th>
+      <th>Link</th>
+    </tr>
+    <tr>
+      <td>Lecture 1</td>
+      <td>Introduction to Web Technologies</td>
+      <td><a class="open-link" href="Lecture 1.html">Open</a></td>
+    </tr>
+    <tr>
+      <td>Lecture 2</td>
+      <td>HTML Basics</td>
+      <td><a class="open-link" href="Lecture 2.html">Open</a></td>
+    </tr>
+    <tr>
+      <td>Lecture 3</td>
+      <td>HTML Forms and Media</td>
+      <td><a class="open-link" href="Lecture 3.html">Open</a></td>
+    </tr>
+    <tr>
+      <td>Lecture 4</td>
+      <td>Introduction to CSS</td>
+      <td><a class="open-link" href="Lecture 4.html">Open</a></td>
+    </tr>
+    <tr>
+      <td>Lecture 5</td>
+      <td>CSS Selectors</td>
+      <td><a class="open-link" href="Lecture 5.html">Open</a></td>
+    </tr>
+    <tr>
+      <td>Lecture 6</td>
+      <td>CSS Box Model</td>
+      <td><a class="open-link" href="Lecture 6.html">Open</a></td>
+    </tr>
+    <tr>
+      <td>Lecture 7</td>
+      <td>Responsive Web Design</td>
+      <td><a class="open-link" href="Lecture 7.html">Open</a></td>
+    </tr>
+    <tr>
+      <td>Lecture 8</td>
+      <td>Introduction to JavaScript</td>
+      <td><a class="open-link" href="Lecture 8.html">Open</a></td>
+    </tr>
+  </table>
+</div>
+
+<div class="footer">
+  <p>© 2026 Web Technologies Project</p>
+  <p>Department of Computer Science</p>
+  <p>COMSATS University Islamabad Vehari Campus</p>
+</div>
+</body>
+</html>
